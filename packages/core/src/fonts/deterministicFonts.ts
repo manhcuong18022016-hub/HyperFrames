@@ -68,6 +68,9 @@ export const GENERIC_FAMILIES: ReadonlySet<string> = new Set([
   "fangsong",
   "-apple-system",
   "blinkmacsystemfont",
+  "apple color emoji",
+  "segoe ui emoji",
+  "segoe ui symbol",
 ]);
 
 // Keywords valid as a whole font-family value; they name no font.
