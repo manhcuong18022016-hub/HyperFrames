@@ -94,14 +94,14 @@
     "prepublishOnly": "echo skip"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.6",
+    "@hono/node-server": "^2.1.13",
     "@hyperframes/core": "workspace:*",
     "@hyperframes/engine": "workspace:*",
     "@hyperframes/lint": "workspace:*",
     "@hyperframes/parsers": "workspace:*",
     "@hyperframes/share": "workspace:*",
     "@hyperframes/studio-server": "workspace:*",
-    "hono": "^4.13.16",
+    "hono": "^4.13.28",
     "linkedom": "0.18.12",
     "postcss": "^8.4.0",
     "puppeteer": "~25.13.0",
